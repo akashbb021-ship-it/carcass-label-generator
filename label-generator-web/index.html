@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Online Carcass Track – Label Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="header">
+    <div class="brand">
+      <img src="logo.png" />
+      <div class="titles">
+        <div class="title-main">Carcass Track</div>
+        <div class="title-sub">Label Generator</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <input id="gt" placeholder="GT Code" onblur="fillFromGT()" />
+    <input id="spec" placeholder="Size + Pattern" readonly />
+    <input id="prodDate" type="date" />
+    <input id="shift" value="A" />
+    <input id="extra" value="101" />
+    <input id="ulcStart" placeholder="Start ULC (HC650)" />
+    <input id="count" type="number" min="1" placeholder="Total labels" />
+    <button onclick="generate()">Generate</button>
+    <button onclick="window.print()">Print</button>
+  </div>
+
+  <div id="pages"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="gt_master.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
